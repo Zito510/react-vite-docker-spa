@@ -1,0 +1,31 @@
+# Node & Build-Artefakte
+node_modules
+dist
+build
+.cache
+.tmp
+
+# Versionskontrolle & IDE
+.git
+.gitignore
+.vscode
+.idea
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS-spezifisch
+.DS_Store
+Thumbs.db
+
+# Env/Secrets
+.env
+.env.*
+!.env.example
+
+# Tests
+coverage
